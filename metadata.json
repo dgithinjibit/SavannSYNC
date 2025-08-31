@@ -1,0 +1,5 @@
+{
+  "name": "SavannaSync ECDE Dashboard",
+  "description": "A data-driven education management dashboard to monitor and manage Early Childhood Development Education (ECDE) centers. It provides real-time insights, automated compliance monitoring, AI-powered recommendations, and a transparent ledger.",
+  "requestFramePermissions": []
+}
